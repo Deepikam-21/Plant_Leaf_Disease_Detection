@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.9543334151730911,
+  "precision": 0.9362240273089307,
+  "recall": 0.9477534806900456,
+  "f1": 0.9413544923885506,
+  "test_images": 8146,
+  "architecture": "MobileNetV2"
+}
